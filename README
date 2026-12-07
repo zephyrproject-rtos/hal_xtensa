@@ -17,5 +17,14 @@ compile one function per file. These should be removed. See
 16324fd861596f57517524cd9d6fc66b077db4e8.
 
 
+2) Core state save/restore.
+---------------------------
+
+src/hal/core-save.S and src/hal/core-restore.S include hal-core-state.h
+instead of xtruntime-core-state.h, which is kept from the older HAL.
+include/xtensa/mpuasm.h defaults XCHAL_MPU_SEGMENT_BITS for core
+configurations that do not define it.
+
+
 This file should be updated accordingly to reflect any new changes required
 in new HALs.
