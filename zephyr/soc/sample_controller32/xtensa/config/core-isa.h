@@ -732,6 +732,9 @@
 #define XCHAL_MPU_ALIGN_BITS		12
 #define XCHAL_MPU_ALIGN			4096
 
+#define XCHAL_MPU_SEGMENT_BITS		5	/* MPU segment field width (at) */
+#define XCHAL_MPU_SEGMENT_MASK		0x1F	/* MPU segment field bitmask (at) */
+
 #endif /* !XTENSA_HAL_NON_PRIVILEGED_ONLY */
 
 
