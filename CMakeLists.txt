@@ -50,6 +50,12 @@ if(CONFIG_XTENSA_HAL)
     src/hal/windowspill_asm.S
     )
 
+  zephyr_library_sources_ifdef(CONFIG_PM_S2RAM
+    src/hal/cache_asm_nw.S
+    src/hal/core-restore.S
+    src/hal/core-save.S
+    )
+
   zephyr_library_link_libraries(XTENSA_HAL)
   target_link_libraries(XTENSA_HAL INTERFACE zephyr_interface)
 
